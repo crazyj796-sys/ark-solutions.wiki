@@ -1,4 +1,4 @@
-# How to Improve Website Rankings in Google: [[Mastering SEO](https://arksolution.netlify.app/#home)](https://arksolution.netlify.app/#home), GEO, and AI Search Optimization
+# How to Improve Website Rankings in Google: [[Mastering SEO](https://arksolution.netlify.app/#home)], GEO, and AI Search Optimization
 Getting your website to rank on the first page of Google isn't about stuffing keywords or buying random backlinks anymore. The search landscape has completely evolved, blending traditional algorithms with AI search overviews, conversational LLMs, and direct answer engines
 
 If you want to build real, lasting organic visibility, you need a strategy that covers technical SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO)
